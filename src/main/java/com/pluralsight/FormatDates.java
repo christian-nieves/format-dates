@@ -26,6 +26,12 @@ public class FormatDates {
         String formattedDateTime = todayDateTime.format(dateTimeFormatter2);
         System.out.println(formattedDateTime);
 
+        DateTimeFormatter dateTimeFormatter3 = DateTimeFormatter.ofPattern("h:mm a 'on' dd-MMM-yyyy 'in local time zone'");
+        String formarttedDateTimeOn = todayDateTime.format(dateTimeFormatter3);
+        System.out.println(formarttedDateTimeOn);
+
+
+
 
 
     }
